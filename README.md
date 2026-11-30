@@ -145,4 +145,4 @@ python -m src.main
 
 ## 📊 Apresentação Executiva (Pitch)
 
-- [Acessar apresentação de 6 slides no Google Slides](LINK)
+- [Acessar apresentação de 6 slides no Google Slides](LIhttps://docs.google.com/presentation/d/1-ZZxXQb2DtcTdI6sxv8joXDU1gjdn0e1nDvS_Kdx9oI/edit?usp=sharingNK)
